@@ -714,10 +714,6 @@ h2 {
   font-weight: 700;
 }
 
-.float-call {
-  background: var(--blue);
-}
-
 .float-wa {
   background: #128c7e;
 }
@@ -794,7 +790,7 @@ h2 {
     right: 0;
     bottom: 0;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 10px;
     padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
     background: rgba(7, 24, 47, 0.94);
@@ -858,7 +854,7 @@ h2 {
     right: 0;
     bottom: 0;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 10px;
     padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
     background: rgba(7, 24, 47, 0.94);

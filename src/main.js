@@ -52,12 +52,12 @@ if (form) {
       .filter(Boolean)
       .join(' ')
 
-    const url = `https://wa.me/2348023117294?text=${encodeURIComponent(text)}`
+    const url = `https://wa.me/2348167858858?text=${encodeURIComponent(text)}`
     window.open(url, '_blank', 'noopener,noreferrer')
 
     if (success) {
       success.classList.add('is-visible')
-      success.textContent = 'WhatsApp is opening with your request. If it does not open, call 0802 311 7294.'
+      success.textContent = 'WhatsApp is opening with your request. If it does not open, message 0816 785 8858.'
     }
   })
 }
