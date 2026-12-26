@@ -714,8 +714,14 @@ h2 {
   font-weight: 700;
 }
 
+.float-icon {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
 .float-wa {
-  background: #128c7e;
+  background: #25d366;
 }
 
 .float-long {
@@ -802,10 +808,15 @@ h2 {
     border-radius: 12px;
     font-size: 0.95rem;
     box-shadow: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
   }
 
-  .float-short {
-    display: none;
+  .float-icon {
+    width: 22px;
+    height: 22px;
   }
 
   .float-long {
@@ -866,10 +877,15 @@ h2 {
     border-radius: 12px;
     font-size: 0.95rem;
     box-shadow: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
   }
 
-  .float-short {
-    display: none;
+  .float-icon {
+    width: 22px;
+    height: 22px;
   }
 
   .float-long {
